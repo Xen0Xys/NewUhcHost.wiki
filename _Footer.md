@@ -1,1 +1,1 @@
-[Wiki français](https://github.com/Xen0Xys/NewUhcHost/wiki/Home-(FR))
+_Inspiré par [Mezy UhcCore](https://github.com/Mezy/UhcCore)_
