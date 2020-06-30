@@ -1,0 +1,1 @@
+[Wiki français](https://github.com/Xen0Xys/NewUhcHost/wiki/Home-(FR))
