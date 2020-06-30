@@ -1,3 +1,5 @@
+## [Wiki](https://github.com/Xen0Xys/NewUhcHost/wiki)
+***
 ## English
 > 1. [Home](https://github.com/Xen0Xys/NewUhcHost/wiki/Home-(EN))
 > 2. [Plugin configuration](https://github.com/Xen0Xys/NewUhcHost/wiki/Configuration-(EN))
